@@ -19,8 +19,8 @@ programovací jazyk bude zvolen po vzájemné domluvě.
 *odkaz na disk*
 
 ## :sparkles: Hrubý projektový plán
-### * Struktura rozpisu prací
-### * Ganttův diagram 
+### :diamond_shape_with_a_dot_inside:  Struktura rozpisu prací
+### :diamond_shape_with_a_dot_inside: Ganttův diagram 
 ....
 
 ## :sparkles: Specifikace 
