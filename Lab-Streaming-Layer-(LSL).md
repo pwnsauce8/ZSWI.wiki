@@ -29,6 +29,9 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>> 
 ```
 
+### Receive Data from keyboard, audio and mouse
+.....
+
 
 [CZ] (pro Python)
 1. Stáhnout a nainstalovat Python3 (Pravděpodobně Python už může být nainstalovan. Zjistit to můžete příkazem `python3 --version` pro kontrolu verzi Pythonu)
