@@ -33,7 +33,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 
 
 [CZ] (pro Python)
-1. Stáhnout a nainstalovat Python3 (Pravděpodobně Python už může být nainstalovan. Zjistit to můžete příkazem `python3 --version` pro kontrolu verzi Pythonu)
+1. Stáhnout a nainstalovat Python3 (pravděpodobně, Python už může být nainstalovan. Zjistit to můžete příkazem `python3 --version` pro kontrolu verzi Pythonu)
 2. Nainstalujte `pip3` pro hledání `pylsl`
 3. Nainstalovat `pylsl` můžete příkazem `sudo pip3 install pylsl`
 4. Cestu k `pylsl` můžete zjistit příkazem
