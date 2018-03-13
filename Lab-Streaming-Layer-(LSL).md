@@ -6,11 +6,10 @@
 ...
 
 
-How to Install
---------------
+# **How to Install**
 
-### :sparkles:  Linux
-[EN] 
+## :sparkles:  Linux
+[EN]
 #### Toolchain
 * Clang 3.5
 * GCC 6.2
@@ -21,8 +20,14 @@ How to Install
 * Qt 	`sudo apt-get install qtbase5-dev`
 
 #### Build instructions
-1. extract the zip file or clone the repository (git clone https://github.com/sccn/labstreaminglayer.git)
-2. ...
+I will use 1. option from INSTALL.md (in tree builds build the LSL library and all apps you explicitely enable)
+
+1. Extract the zip file or clone the repository (git clone https://github.com/sccn/labstreaminglayer.git)
+2. Open a terminal/shell/command prompt and change to the labstreaminglayer directory.
+3. Create if not exist `mkdir build`
+4. `cd build`
+5. `ccmake ..`
+6. ...
 
 
 #### :diamond_shape_with_a_dot_inside: (Install only for Python)
@@ -45,7 +50,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 .....
 
 
-[CZ] 
+[CZ]
 #### Potřebné nástroje
 * Clang 3.5
 * GCC 6.2
@@ -56,8 +61,12 @@ Type "help", "copyright", "credits" or "license" for more information.
 * Qt 	`sudo apt-get install qtbase5-dev`
 
 #### Instrukce
-1. extract the zip file or clone the repository (git clone https://github.com/sccn/labstreaminglayer.git)
-2. ...
+1. Clone (git clone https://github.com/sccn/labstreaminglayer.git)
+2. Pomoci Terminalu přejit do labstreaminglayer
+3. Vytvořit, pokud neexistuje `mkdir build`
+4. `cd build`
+5. `ccmake ..`
+6. ...
 
 #### :diamond_shape_with_a_dot_inside: (Instalace jenom pro Python)
 1. Stáhnout a nainstalovat Python3 (pravděpodobně, Python už může být nainstalovan. Zjistit to můžete příkazem `python3 --version` pro kontrolu verzi Pythonu)
@@ -74,7 +83,8 @@ Type "help", "copyright", "credits" or "license" for more information.
 <module 'pylsl' from '/usr/local/lib/python3.5/dist-packages/pylsl/__init__.py'>
 >>> 
 ```
-### :sparkles:  Windows 
+## :sparkles:  Windows 
+[EN] 
 #### Toolchain
 * Visual Studio 2015 (alternate), or Visual Studio 2017
 
