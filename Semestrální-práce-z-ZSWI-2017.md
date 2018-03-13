@@ -1,5 +1,5 @@
 **Téma zadání: Měření motorických evokovaných potenciálů**
-==========================================================
+----------------------------------------------------------
 **Kontakt:** Pavel Mautner mautner@kiv.zcu.cz, Tomáš Prokop prokop@kiv.zcu.cz      
 **Tým:**    Jan Rychlík, Roman Kalivoda, Zhanel Mukanova 
 
