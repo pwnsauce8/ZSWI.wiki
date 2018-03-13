@@ -61,6 +61,8 @@ Type "help", "copyright", "credits" or "license" for more information.
 * Qt 	`sudo apt-get install qtbase5-dev`
 
 #### Instrukce
+Použiju první variantu z INSTALL.md pro instalaci (in tree builds build the LSL library and all apps you explicitely enable)
+
 1. Clone (git clone https://github.com/sccn/labstreaminglayer.git)
 2. Pomoci Terminalu přejit do labstreaminglayer
 3. Vytvořit, pokud neexistuje `mkdir build`
