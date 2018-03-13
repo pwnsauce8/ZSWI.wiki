@@ -1,5 +1,4 @@
-**Lab Streaming Layer ([LSL](https://github.com/sccn/labstreaminglayer))**
-==========================================================================
+
 
 ## Author: Christian A. Kothe
 
