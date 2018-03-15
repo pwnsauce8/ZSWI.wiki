@@ -24,6 +24,9 @@
 
 ## :sparkles:  Linux
 [EN]
+#### Useful links
+* [Error: "Target "LabRecorder" links to target "Boost::iostreams"..."](https://github.com/sccn/labstreaminglayer/issues/241)
+* [Error: CMake cannot detect the dependencies between the different Boost libraries](https://stackoverflow.com/questions/42123509/cmake-finds-boost-but-the-imported-targets-not-available-for-boost-version)
 #### Toolchain
 * Clang 3.5
 * GCC 6.2
