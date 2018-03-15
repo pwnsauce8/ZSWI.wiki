@@ -19,7 +19,7 @@
 * Boost	`sudo apt-get install libboost-dev`
 * Qt 	`sudo apt-get install qtbase5-dev`
 
-#### Build instructions
+#### :diamond_shape_with_a_dot_inside: (Install from INSTALL.md)
 I will use 1. option from INSTALL.md (in tree builds build the LSL library and all apps you explicitely enable)
 
 1. Extract the zip file or clone the repository (git clone https://github.com/sccn/labstreaminglayer.git)
@@ -27,8 +27,45 @@ I will use 1. option from INSTALL.md (in tree builds build the LSL library and a
 3. Create if not exist `mkdir build`
 4. `cd build`
 5. `ccmake ..`
-6. ...
+6. Press `Configure`
+7. Select your compiler and click Finish.
+8. If necessary, change options or add options/paths
 
+> Qt5_DIR      /usr/lib/x86_64-linux-gnu/cmake/Qt5       
+> BOOST_ROOT   /usr/local/boost_1_65_1
+
+9. Click `Configure` and `Generate`
+10. `cmake --build . --config Release --target install`
+
+#### :diamond_shape_with_a_dot_inside: (Install from build_unix.sh)
+1. Open terminal
+2. `$cd labstreaminglayer-master`
+3. `$./build_unix.sh`
+
+#### :diamond_shape_with_a_dot_inside: (Install from lslbuild.py)
+1. Open terminal
+2. `$cd labstreaminglayer-master`
+3. `$python lslbuild.py`
+
+#### :diamond_shape_with_a_dot_inside: (Install only library liblsl.so)
+
+1. Open a terminal
+2. Unpack the source archive (or check out the latest development version via Mercurial)
+3. Change into $LIBLSL_ROOT
+  `$ cd $LIBLSL_ROOT`
+4. Create a build folder
+```
+  $ mkdir build
+  $ cd build
+```
+5. Execute cmake
+  * If you want to compile and use the included boost libraries:
+    `$ cmake ..`
+  * If you want to use your system boost libraries:
+    `$ cmake .. -DUSE_SYSTEM_BOOST=ON`
+6. Build the library
+  `$ make`
+7. Once the build finishes, the library (liblsl.so) can be found in $LIBLSL_ROOT/build/src
 
 #### :diamond_shape_with_a_dot_inside: (Install only for Python)
 1. Download and install Python3 (Python might already be installed on your computer. Type `python3 --version` to check if you have Python version 2 or 3 installed)
