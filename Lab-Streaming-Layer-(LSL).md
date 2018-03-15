@@ -8,6 +8,20 @@
 
 # **How to Install**
 
+## :sparkles:  Windows 
+[EN] 
+#### Toolchain
+* Visual Studio 2015 (alternate), or Visual Studio 2017
+
+#### Prerequisites
+* CMake
+* Boost
+* Qt
+
+#### Build instructions
+1. extract the zip file or clone the repository (git clone https://github.com/sccn/labstreaminglayer.git)
+2. ...
+
 ## :sparkles:  Linux
 [EN]
 #### Toolchain
@@ -122,16 +136,4 @@ Type "help", "copyright", "credits" or "license" for more information.
 <module 'pylsl' from '/usr/local/lib/python3.5/dist-packages/pylsl/__init__.py'>
 >>> 
 ```
-## :sparkles:  Windows 
-[EN] 
-#### Toolchain
-* Visual Studio 2015 (alternate), or Visual Studio 2017
 
-#### Prerequisites
-* CMake
-* Boost
-* Qt
-
-#### Build instructions
-1. extract the zip file or clone the repository (git clone https://github.com/sccn/labstreaminglayer.git)
-2. ...
