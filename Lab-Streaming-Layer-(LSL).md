@@ -4,9 +4,19 @@
  [The lab streaming layer (LSL)](https://github.com/sccn/labstreaminglayer.git) is a system for the unified collection of measurement time series in research experiments that handles both the networking, time-synchronization, (near-) real-time access as well as optionally the centralized collection, viewing and disk recording of the data.         
 [CZ]
 ...
+# **Navigation**
+1. [How to Install ](#how-to-install)
+    * [Windows](#sparkles--windows)
+    * [Linux](#sparkles--linux)
+         *  [Install from INSTALL.md](#diamond_shape_with_a_dot_inside-install-from-installmd)
+         *  [Install from build_unix.sh](#diamond_shape_with_a_dot_inside-install-from-build_unixsh)
+         *  [Install from lslbuild.py](#diamond_shape_with_a_dot_inside-install-from-lslbuildpy)
+         *  [Install only library liblsl.so](#diamond_shape_with_a_dot_inside-install-only-library-liblslso)
+         *  [Install only for Python](#diamond_shape_with_a_dot_inside-install-only-for-python)
 
 
-# **How to Install**
+
+# How to Install
 
 ## :sparkles:  Windows 
 [EN] 
