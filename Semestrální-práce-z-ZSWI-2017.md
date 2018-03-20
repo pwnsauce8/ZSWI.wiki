@@ -14,10 +14,6 @@ programovací jazyk bude zvolen po vzájemné domluvě.
 
 ## :sparkles: Podrobný projektový plán
 *odkaz na disk*
-
-## :sparkles: Seznam dobrovolníků
-*odkaz na disk*
-
 ## :sparkles: Hrubý projektový plán
 ### :diamond_shape_with_a_dot_inside:  Struktura rozpisu prací
 ### :diamond_shape_with_a_dot_inside: Ganttův diagram 
