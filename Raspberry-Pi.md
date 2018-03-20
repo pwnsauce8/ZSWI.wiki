@@ -2,3 +2,67 @@
 ----------------
 [Dokumentace](https://www.raspberrypi.org)
 
+
+## :sparkles: Best Operating Systems for Raspberry Pi 3:
+**1. Raspbian OS – The Best OS for Raspberry Pi 3**    
+[Download](https://www.raspberrypi.org/downloads/)    
+      
+<img src="http://infoweb.org.ua/wp-content/uploads/2016/06/Raspbian-1024x552.png" width="450" heigth="350">
+        
+> * The Raspbian is a lightweight OS which is based on Debian distribution
+> * It comes with pre-installed software like LibreOffice, email client, etc.
+> * You will easily find the guidelines and troubleshooting for Raspbian
+
+**2. Windows 10 IoT Core**
+
+<img src="https://i0.wp.com/www.iotleague.com/wp-content/uploads/2015/11/DefaultApp.png?fit=564%2C427" width="450" heigth="350">
+        
+> * Projects like automated robots, home automation system, building smart gadgets, etc. can be successfully completed by the support of this Operating System
+> * Windows 10 IoT Core is best for prototype development of connected devices
+
+**3. Arch Linux ARM**
+
+<img src="http://wordpress.gambas.one/wp-content/uploads/2017/01/Arch-Linux-ARM.png" width="450" heigth="350">
+        
+> * Full control over your Pi device
+> * It is a distribution of Linux for ARM computers
+> * Its simple base structure will provide you with the access of shaping the system according to your needs.
+
+**4. Snappy Ubuntu**
+
+<img src="https://www.raspberrypistarterkits.com/wp-content/uploads/2017/02/snappy.jpeg" width="450" heigth="350">
+        
+> * It is one of the most recommended Raspberry Pi Operating Systems
+> * The Snappy Ubuntu Core 15.04 can be downloaded and loaded on an SD card with 4GB storage space
+> * It includes the advanced applications from Github and others
+> * The updates are made automatically
+    
+    
+[Link](https://www.raspberrypistarterkits.com/products/operating-systems-raspberry-pi/)
+
+
+## :sparkles: A module to control Raspberry Pi GPIO channels:
+[Download RPi.GPIO](https://pypi.python.org/pypi/RPi.GPIO)   
+
+## GPIO Control Example
+[Example Link](http://explainingcomputers.com/rasp_pi_robotics.html)
+> How to turn on and off LEDs on Raspberry Pi's general purpose input-output (GPIO) pins.
+```python
+import RPi.GPIO as GPIO
+import time
+GPIO.setmode(GPIO.BOARD)
+GPIO.setup(7,GPIO.OUT)
+GPIO.setup(7,GPIO.OUT)
+GPIO.setup(7,GPIO.OUT)
+for x in range(0,7):
+    GPIO.output(7,True)
+    time.sleep(.5)
+    GPIO.output(7,False)
+    GPIO.output(11,True)
+    time.sleep(.5)
+    GPIO.output(11,False)
+    GPIO.output(13,True)
+    time.sleep(.5)
+    GPIO.output(13,False)
+GPIO.cleanup()
+```
