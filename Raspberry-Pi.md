@@ -2,6 +2,14 @@ The Raspberry Pi is a series of small single-board computers.
 
 [Dokumentace](https://www.raspberrypi.org)
 
+## :sparkles: Navigation
+1. [Operating Systems](#sparkles-best-operating-systems-for-raspberry-pi-3)
+    * Raspbian OS – The Best OS for Raspberry Pi 3
+    * Windows 10 IoT Core
+    * Arch Linux ARM
+    * Snappy Ubuntu
+2.  [A module to control Raspberry Pi GPIO channels](#sparkles-a-module-to-control-raspberry-pi-gpio-channels)
+
 
 ## :sparkles: Best Operating Systems for Raspberry Pi 3:
 **1. Raspbian OS – The Best OS for Raspberry Pi 3**    
@@ -44,7 +52,7 @@ The Raspberry Pi is a series of small single-board computers.
 ## :sparkles: A module to control Raspberry Pi GPIO channels:
 [Download RPi.GPIO](https://pypi.python.org/pypi/RPi.GPIO)   
 
-## GPIO Control Example
+### GPIO Control Example
 [Example Link](http://explainingcomputers.com/rasp_pi_robotics.html)
 > How to turn on and off LEDs on Raspberry Pi's general purpose input-output (GPIO) pins.
 ```python
