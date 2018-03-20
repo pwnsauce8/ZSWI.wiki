@@ -1,3 +1,5 @@
+The Raspberry Pi is a series of small single-board computers.    
+Raspberry Pi 3: 
 
 [Dokumentace](https://www.raspberrypi.org)
 
