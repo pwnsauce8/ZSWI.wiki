@@ -59,9 +59,9 @@ The Raspberry Pi is a series of small single-board computers.
 import RPi.GPIO as GPIO
 import time
 GPIO.setmode(GPIO.BOARD) # set board mode
-GPIO.setup(7,GPIO.OUT)   # set up pin 7
-GPIO.setup(11,GPIO.OUT)  # set up pin 11
-GPIO.setup(13,GPIO.OUT)  # set up pin 13
+GPIO.setup(7,GPIO.OUT)   # set up pin 7 to out
+GPIO.setup(11,GPIO.OUT)  # set up pin 11 to out
+GPIO.setup(13,GPIO.OUT)  # set up pin 13 to out
 for x in range(0,7):
     GPIO.output(7,True)  # turn on pin 7
     time.sleep(.5)
