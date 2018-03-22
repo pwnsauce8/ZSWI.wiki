@@ -8,8 +8,14 @@ The Raspberry Pi is a series of small single-board computers.
     * Windows 10 IoT Core
     * Arch Linux ARM
     * Snappy Ubuntu
-2.  [A module to control Raspberry Pi GPIO channels](#sparkles-a-module-to-control-raspberry-pi-gpio-channels)
-
+2. Python packeges install
+3.  [A module to control Raspberry Pi GPIO channels](#sparkles-a-module-to-control-raspberry-pi-gpio-channels)
+    * [GPIO install for Raspbian Wheezy](#diamond_shape_with_a_dot_inside-for-raspbian-wheezy)
+    * [GPIO install for other distributions](#diamond_shape_with_a_dot_inside--other-distributions)
+    * [GRIO example control](#diamond_shape_with_a_dot_inside--gpio-control-example)
+4. CMake install (Version 3.10)
+5. Boost install (Version 1.65.1)
+6. Lab Streaming layers install
 
 ## :sparkles: Best Operating Systems for Raspberry Pi 3:
 **1. Raspbian OS – The Best OS for Raspberry Pi 3**    
@@ -50,9 +56,36 @@ The Raspberry Pi is a series of small single-board computers.
 
 
 ## :sparkles: A module to control Raspberry Pi GPIO channels:
-[Download RPi.GPIO](https://pypi.python.org/pypi/RPi.GPIO)   
+These pins are a physical interface between the Pi and the outside world.
+![pins-img](https://www.raspberrypi.org/documentation/usage/gpio/images/a-and-b-gpio-numbers.png)    
+[Download RPi.GPIO](https://pypi.python.org/pypi/RPi.GPIO)     
+#### :diamond_shape_with_a_dot_inside: For Raspbian Wheezy
+```bash
+$ sudo apt-get update
+$ sudo apt-get install python-rpi.gpio python3-rpi.gpio
 
-### GPIO Control Example
+# To install the latest development version from the project source code library:
+
+$ sudo apt-get install python-dev python3-dev
+$ sudo apt-get install mercurial
+$ sudo apt-get install python-pip python3-pip
+$ sudo apt-get remove python-rpi.gpio python3-rpi.gpio
+$ sudo pip install hg+http://hg.code.sf.net/p/raspberry-gpio-python/code#egg=RPi.GPIO
+$ sudo pip-3.2 install hg+http://hg.code.sf.net/p/raspberry-gpio-python/code#egg=RPi.GPIO
+
+# To revert back to the default version in Raspbian:
+
+$ sudo pip uninstall RPi.GPIO
+$ sudo pip-3.2 uninstall RPi.GPIO
+$ sudo apt-get install python-rpi.gpio python3-rpi.gpio
+```
+
+#### :diamond_shape_with_a_dot_inside:  Other Distributions
+```bash
+$ sudo pip install RPi.GPIO
+```
+
+#### :diamond_shape_with_a_dot_inside:  GPIO Control Example
 [Example Link](http://explainingcomputers.com/rasp_pi_robotics.html)
 > How to turn on and off LEDs on Raspberry Pi's general purpose input-output (GPIO) pins.
 ```python
