@@ -8,7 +8,7 @@ The Raspberry Pi is a series of small single-board computers.
     * Windows 10 IoT Core
     * Arch Linux ARM
     * Snappy Ubuntu
-2. [Setup RASPBERRY PI whithout a monitor or keyboard (Windows)](#sparkles-setup-raspberry-pi-whithout-a-monitor-or-keyboard-windows)
+2. [Setup RASPBERRY PI whithout a monitor or keyboard (Windows) + interface](#sparkles-setup-raspberry-pi-whithout-a-monitor-or-keyboard-windows--interface)
 2. [Setup RASPBERRY PI whithout a monitor or keyboard (Linux)](#sparkles-setup-raspberry-pi-whithout-a-monitor-or-keyboard-linux)
 2. Python packeges install
 3.  [A module to control Raspberry Pi GPIO channels](#sparkles-a-module-to-control-raspberry-pi-gpio-channels)
@@ -56,6 +56,43 @@ The Raspberry Pi is a series of small single-board computers.
     
 [Link](https://www.raspberrypistarterkits.com/products/operating-systems-raspberry-pi/)
 
+## :sparkles: Setup Raspberry Pi whithout a monitor or keyboard (Windows) + Interface:
+#### Toolchain
+
+* [SDFormatter](https://www.sdcard.org/downloads/formatter_4/)
+* [Win32 Disk Imager](https://sourceforge.net/projects/win32diskimager/)
+* [Advanced IP Scanner](http://www.advanced-ip-scanner.com/index2.php?utm_expid=62919999-64.-FO7UY40RKWq85Ty4Z8jaw.1)
+* [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
+
+for interface
+* [VNC Viewer](https://www.realvnc.com/en/connect/download/viewer/)
+
+#### Setup
+
+1. Download Raspbian Image      
+[OS for Raspberry download](https://www.raspberrypi.org/downloads/)
+2. Write Image to SD Card
+Write the image to SD card. Use Win32 Disk Imager or [Etcher](https://etcher.io/)
+3. Add “SSH” File to the SD Card Root
+Enable SSH by placing a file named “ssh” (without any extension) onto the boot partition of the SD card
+
+4. Boot Rasspberry Pi
+Pop your prepared SD card, power and a network cable into the Pi.
+5. Find your Pi’s IP Address
+6. SSH into your Pi
+I use PuTTY
+The default credentials are:
+```bash
+username: pi
+password: raspberry
+```
+7. Configure your Pi
+`sudo raspi-config`
+
+#### Setup with interface
+1. Use VNC Viewer
+2. File -> New Connection
+3. Add your Pi’s IP Address
 
 ## :sparkles: Setup Raspberry Pi whithout a monitor or keyboard (Linux):
 #### Toolchain
@@ -70,7 +107,9 @@ The Raspberry Pi is a series of small single-board computers.
     2. Select your SD card
     3. FLASH!
 3. Add “SSH” File to the SD Card Root
+Enable SSH by placing a file named “ssh” (without any extension) onto the boot partition of the SD card
 4. Boot Rasspberry Pi
+Pop your prepared SD card, power and a network cable into the Pi.
 5. Find your Pi’s IP Address
 6. SSH into your Pi
 I use PuTTY
@@ -81,30 +120,7 @@ password: raspberry
 ```
 7. Configure your Pi
 
-## :sparkles: Setup Raspberry Pi whithout a monitor or keyboard (Windows):
-#### Toolchain
 
-* [SDFormatter](https://www.sdcard.org/downloads/formatter_4/)
-* [Win32 Disk Imager](https://sourceforge.net/projects/win32diskimager/)
-* [Advanced IP Scanner](http://www.advanced-ip-scanner.com/index2.php?utm_expid=62919999-64.-FO7UY40RKWq85Ty4Z8jaw.1)
-* [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
-
-#### Setup
-
-1. Download Raspbian Image      
-[OS for Raspberry download](https://www.raspberrypi.org/downloads/)
-2. Write Image to SD Card
-3. Add “SSH” File to the SD Card Root
-4. Boot Rasspberry Pi
-5. Find your Pi’s IP Address
-6. SSH into your Pi
-I use PuTTY
-The default credentials are:
-```bash
-username: pi
-password: raspberry
-```
-7. Configure your Pi
 
 
 
