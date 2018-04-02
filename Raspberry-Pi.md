@@ -8,7 +8,7 @@ The Raspberry Pi is a series of small single-board computers.
     * Windows 10 IoT Core
     * Arch Linux ARM
     * Snappy Ubuntu
-2. [Set up RASPBERRY PI whithout a monitor or keyboard (Windows)](#sparkles-set-up-raspberry-pi-whithout-a-monitor-or-keyboard-windows)
+2. [Setup RASPBERRY PI whithout a monitor or keyboard (Windows)](#sparkles-setup-raspberry-pi-whithout-a-monitor-or-keyboard-windows)
 2. Python packeges install
 3.  [A module to control Raspberry Pi GPIO channels](#sparkles-a-module-to-control-raspberry-pi-gpio-channels)
     * [GPIO install for Raspbian Wheezy](#diamond_shape_with_a_dot_inside-for-raspbian-wheezy)
@@ -56,13 +56,29 @@ The Raspberry Pi is a series of small single-board computers.
 [Link](https://www.raspberrypistarterkits.com/products/operating-systems-raspberry-pi/)
 
 
-## :sparkles: Set up Raspberry Pi whithout a monitor or keyboard (Windows):
+## :sparkles: Setup Raspberry Pi whithout a monitor or keyboard (Windows):
 #### Toolchain
 
 * [SDFormatter](https://www.sdcard.org/downloads/formatter_4/)
 * [Win32 Disk Imager](https://sourceforge.net/projects/win32diskimager/)
 * [Advanced IP Scanner](http://www.advanced-ip-scanner.com/index2.php?utm_expid=62919999-64.-FO7UY40RKWq85Ty4Z8jaw.1)
 * [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
+
+#### Setup
+
+1. Download Raspbian Image
+2. Write Image to SD Card
+3. Add “SSH” File to the SD Card Root
+4. Boot Rasspberry Pi
+5. Find your Pi’s IP Address
+6. SSH into your Pi
+I use PuTTY
+The default credentials are:
+```bash
+username: pi
+password: raspberry
+```
+7. Configure your Pi
 
 #### OS       
 [OS for Raspberry download](https://www.raspberrypi.org/downloads/)
