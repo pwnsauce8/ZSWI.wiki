@@ -9,6 +9,7 @@ The Raspberry Pi is a series of small single-board computers.
     * Arch Linux ARM
     * Snappy Ubuntu
 2. [Setup RASPBERRY PI whithout a monitor or keyboard (Windows)](#sparkles-setup-raspberry-pi-whithout-a-monitor-or-keyboard-windows)
+2. [Setup RASPBERRY PI whithout a monitor or keyboard (Linux)](#sparkles-setup-raspberry-pi-whithout-a-monitor-or-keyboard-linux)
 2. Python packeges install
 3.  [A module to control Raspberry Pi GPIO channels](#sparkles-a-module-to-control-raspberry-pi-gpio-channels)
     * [GPIO install for Raspbian Wheezy](#diamond_shape_with_a_dot_inside-for-raspbian-wheezy)
@@ -56,6 +57,30 @@ The Raspberry Pi is a series of small single-board computers.
 [Link](https://www.raspberrypistarterkits.com/products/operating-systems-raspberry-pi/)
 
 
+## :sparkles: Setup Raspberry Pi whithout a monitor or keyboard (Linux):
+#### Toolchain
+* [Etcher](https://etcher.io/)  (SD card writing tool)
+
+#### Setup
+
+1. Download Raspbian Image      
+[OS for Raspberry download](https://www.raspberrypi.org/downloads/)
+2. Write Image to SD Card use Etcher
+    1. Select your `.img`
+    2. Select your SD card
+    3. FLASH!
+3. Add “SSH” File to the SD Card Root
+4. Boot Rasspberry Pi
+5. Find your Pi’s IP Address
+6. SSH into your Pi
+I use PuTTY
+The default credentials are:
+```bash
+username: pi
+password: raspberry
+```
+7. Configure your Pi
+
 ## :sparkles: Setup Raspberry Pi whithout a monitor or keyboard (Windows):
 #### Toolchain
 
@@ -66,7 +91,8 @@ The Raspberry Pi is a series of small single-board computers.
 
 #### Setup
 
-1. Download Raspbian Image
+1. Download Raspbian Image      
+[OS for Raspberry download](https://www.raspberrypi.org/downloads/)
 2. Write Image to SD Card
 3. Add “SSH” File to the SD Card Root
 4. Boot Rasspberry Pi
@@ -80,8 +106,6 @@ password: raspberry
 ```
 7. Configure your Pi
 
-#### OS       
-[OS for Raspberry download](https://www.raspberrypi.org/downloads/)
 
 
 ## :sparkles: A module to control Raspberry Pi GPIO channels:
