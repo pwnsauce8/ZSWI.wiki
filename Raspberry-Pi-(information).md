@@ -144,6 +144,7 @@ network={
 }
 ```
 .....
+[Link](http://support.zcu.cz/index.php/P%C5%99ipojen%C3%AD_mobiln%C3%ADch_za%C5%99%C3%ADzen%C3%AD/Jak_se_p%C5%99ipojit/Linux_Debian)
 
 ## :sparkles: A module to control Raspberry Pi GPIO channels:
 These pins are a physical interface between the Pi and the outside world.
