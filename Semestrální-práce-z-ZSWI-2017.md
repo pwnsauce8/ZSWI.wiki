@@ -12,18 +12,17 @@ různých programovacích jazycích (https://github.com/sccn/labstreaminglayer).
 funkční implementace LSL protokolu a naměřené datasety od alespoň deseti různých osob. Konkrétní
 programovací jazyk bude zvolen po vzájemné domluvě.      
 
-## :sparkles: Podrobný projektový plán
-*odkaz na disk*
-## :sparkles: Hrubý projektový plán
-### :diamond_shape_with_a_dot_inside:  Struktura rozpisu prací
-### :diamond_shape_with_a_dot_inside: Ganttův diagram 
-....
+## :sparkles: Navigace:
+1. [Dokumentace]()
+2. [Celý postup řešení]()
+2. [Testovací protokol]()
+3. [Uživatelský manuál]()
+4. [Výsledky projektu]()
 
-## :sparkles: Specifikace 
-....
+## :sparkles: Celá dokumentace k projektu
+[Link](https://github.com/pwnsauce8/ZSWI/tree/master/Dokumenty)
 
-## :sparkles: Způsoby testování 
-....
+## :sparkles: Celý postup řešení
 
 ## :sparkles: Testovací protokol
 ....
