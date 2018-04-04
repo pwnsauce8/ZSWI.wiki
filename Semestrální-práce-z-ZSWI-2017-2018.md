@@ -13,11 +13,11 @@ funkční implementace LSL protokolu a naměřené datasety od alespoň deseti r
 programovací jazyk bude zvolen po vzájemné domluvě.      
 
 ## :sparkles: Navigace:
-1. [Dokumentace]()
-2. [Celý postup řešení]()
-2. [Testovací protokol]()
-3. [Uživatelský manuál]()
-4. [Výsledky projektu]()
+1. [Dokumentace](#sparkles-celá-dokumentace-k-projektu)
+2. [Celý postup řešení](#sparkles-celý-postup-řešení)
+2. [Testovací protokol](#sparkles-testovací-protokol)
+3. [Uživatelský manuál](#sparkles-uživatelský-manuál)
+4. [Výsledky projektu](#sparkles-výsledky-projektu)
 
 ## :sparkles: Celá dokumentace k projektu
 [Link](https://github.com/pwnsauce8/ZSWI/tree/master/Dokumenty)
