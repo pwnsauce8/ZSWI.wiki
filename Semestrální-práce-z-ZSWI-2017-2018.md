@@ -23,6 +23,33 @@ programovací jazyk bude zvolen po vzájemné domluvě.
 [Link](https://github.com/pwnsauce8/ZSWI/tree/master/Dokumenty)
 
 ## :sparkles: Celý postup řešení
+1. [Raspbian installation]()
+	* Step 1. SD cart formatting
+	* Step 2. Write Raspbian distributive to SD card
+	* Step 3. First boot Raspberry Pi 3 with PuTTY
+2. [Connect Eduroam wi-fi]()
+3. [Updates]()
+
+### :diamond_shape_with_a_dot_inside: Raspbian installation
+
+#### Step 1. SD cart formatting
+...
+#### Step 2. Write Raspbian distributive to SD card
+...
+
+#### Step 3. First boot Raspberry Pi 3 with PuTTY
+
+### :diamond_shape_with_a_dot_inside: Connect Eduroam wi-fi
+### :diamond_shape_with_a_dot_inside: Updates
+```bash
+sudo apt-get update
+sudo apt-get upgrade
+
+sudo rpi-update
+
+reboot
+```
+
 
 ## :sparkles: Testovací protokol
 ....
