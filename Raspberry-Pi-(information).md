@@ -10,6 +10,7 @@ The Raspberry Pi is a series of small single-board computers.
     * Snappy Ubuntu
 2. [Setup RASPBERRY PI whithout a monitor or keyboard (Windows) + interface](#sparkles-setup-raspberry-pi-whithout-a-monitor-or-keyboard-windows--interface)
 2. [Setup RASPBERRY PI whithout a monitor or keyboard (Linux)](#sparkles-setup-raspberry-pi-whithout-a-monitor-or-keyboard-linux)
+3. [How to connect ZCU Eduroam](#sparkles-how-to-connect-zcu-eduroam)
 2. Python packeges install
 3.  [A module to control Raspberry Pi GPIO channels](#sparkles-a-module-to-control-raspberry-pi-gpio-channels)
     * [GPIO install for Raspbian Wheezy](#diamond_shape_with_a_dot_inside-for-raspbian-wheezy)
@@ -121,8 +122,28 @@ password: raspberry
 7. Configure your Pi
 
 
+## :sparkles: How to connect ZCU Eduroam:
 
-
+1. Download certificate
+`$ wget http://crl.zcu.cz/crl/DigiCert_Assured_ID_Root_CA.der -O /etc/wpa_supplicant/DigiCert_Assured_ID_Root_CA.der`
+2. We will use Wpa-supplicant. 
+3. Edit .conf file
+`sudo nano /etc/wpa_supplicant/wpa_supplicant.conf`
+```bash
+network={
+       ssid="eduroam"
+       key_mgmt=WPA-EAP
+       pairwise=CCMP
+       group=CCMP
+       eap=PEAP
+       ca_cert="/etc/wpa_supplicant/DigiCert_Assured_ID_Root_CA.der"
+       identity="orion-login@zcu.cz"
+       domain_suffix_match="zcu.cz"
+       phase2="auth=MSCHAPV2"
+       password="heslo pro eduroam"
+}
+```
+.....
 
 ## :sparkles: A module to control Raspberry Pi GPIO channels:
 These pins are a physical interface between the Pi and the outside world.
