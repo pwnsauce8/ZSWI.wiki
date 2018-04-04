@@ -9,16 +9,16 @@ The Raspberry Pi is a series of small single-board computers.
     * Arch Linux ARM
     * Snappy Ubuntu
 2. [Setup RASPBERRY PI whithout a monitor or keyboard (Windows) + interface](#sparkles-setup-raspberry-pi-whithout-a-monitor-or-keyboard-windows--interface)
-2. [Setup RASPBERRY PI whithout a monitor or keyboard (Linux)](#sparkles-setup-raspberry-pi-whithout-a-monitor-or-keyboard-linux)
-3. [How to connect ZCU Eduroam](#sparkles-how-to-connect-zcu-eduroam)
-2. Python packeges install
-3.  [A module to control Raspberry Pi GPIO channels](#sparkles-a-module-to-control-raspberry-pi-gpio-channels)
+3. [Setup RASPBERRY PI whithout a monitor or keyboard (Linux)](#sparkles-setup-raspberry-pi-whithout-a-monitor-or-keyboard-linux)
+4. [How to connect ZCU Eduroam](#sparkles-how-to-connect-zcu-eduroam)
+5. Python packeges install
+6.  [A module to control Raspberry Pi GPIO channels](#sparkles-a-module-to-control-raspberry-pi-gpio-channels)
     * [GPIO install for Raspbian Wheezy](#diamond_shape_with_a_dot_inside-for-raspbian-wheezy)
     * [GPIO install for other distributions](#diamond_shape_with_a_dot_inside--other-distributions)
     * [GRIO example control](#diamond_shape_with_a_dot_inside--gpio-control-example)
-4. CMake install (Version 3.10)
-5. Boost install (Version 1.65.1)
-6. Lab Streaming layers install
+7. CMake install (Version 3.10)
+8. Boost install (Version 1.65.1)
+9. Lab Streaming layers install
 
 ## :sparkles: Best Operating Systems for Raspberry Pi 3:
 **1. Raspbian OS – The Best OS for Raspberry Pi 3**    
@@ -125,7 +125,7 @@ password: raspberry
 ## :sparkles: How to connect ZCU Eduroam:
 
 1. Download certificate
-`$ wget http://crl.zcu.cz/crl/DigiCert_Assured_ID_Root_CA.der -O /etc/wpa_supplicant/DigiCert_Assured_ID_Root_CA.der`
+`wget http://crl.zcu.cz/crl/DigiCert_Assured_ID_Root_CA.der -O /etc/wpa_supplicant/DigiCert_Assured_ID_Root_CA.der`
 2. We will use Wpa-supplicant. 
 3. Edit .conf file
 `sudo nano /etc/wpa_supplicant/wpa_supplicant.conf`
@@ -143,7 +143,11 @@ network={
        password="heslo pro eduroam"
 }
 ```
-.....
+> Warning! `Ctrl+v` doesnt work here      
+> Save this file (in nano, press `ctrl+O`), then exit (`ctrl+x`).  
+
+   
+.....     
 [Link](http://support.zcu.cz/index.php/P%C5%99ipojen%C3%AD_mobiln%C3%ADch_za%C5%99%C3%ADzen%C3%AD/Jak_se_p%C5%99ipojit/Linux_Debian)
 
 ## :sparkles: A module to control Raspberry Pi GPIO channels:
