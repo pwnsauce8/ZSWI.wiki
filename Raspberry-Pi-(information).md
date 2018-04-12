@@ -9,7 +9,6 @@ The Raspberry Pi is a series of small single-board computers.
     * Arch Linux ARM
     * Snappy Ubuntu
 2. [Setup RASPBERRY PI whithout a monitor or keyboard (Windows) + interface](#sparkles-setup-raspberry-pi-whithout-a-monitor-or-keyboard-windows--interface)
-3. [Setup RASPBERRY PI whithout a monitor or keyboard (Linux)](#sparkles-setup-raspberry-pi-whithout-a-monitor-or-keyboard-linux)
 4. [How to connect ZCU Eduroam](#sparkles-how-to-connect-zcu-eduroam)
 5. Python packeges install
 6.  [A module to control Raspberry Pi GPIO channels](#sparkles-a-module-to-control-raspberry-pi-gpio-channels)
@@ -80,75 +79,94 @@ Enable SSH by placing a file named “ssh” (without any extension) onto the bo
 4. Boot Rasspberry Pi
 Pop your prepared SD card, power and a network cable into the Pi.
 5. Find your Pi’s IP Address
-6. SSH into your Pi
-I use PuTTY
-The default credentials are:
+6. SSH into your Pi    
+<img src="http://i30.beon.ru/77/22/2282277/96/127305896/2.png" width="450" heigth="350">    
+ 
+I use PuTTY    
+The default credentials are:    
 ```bash
 username: pi
 password: raspberry
 ```
 7. Configure your Pi
-`sudo raspi-config`
+
+`sudo raspi-config`     
+
+<img src="http://i30.beon.ru/77/22/2282277/45/127305945/4.png" width="450" heigth="350">       
 
 #### Setup with interface
 1. Use VNC Viewer
 2. File -> New Connection
 3. Add your Pi’s IP Address
 
-## :sparkles: Setup Raspberry Pi whithout a monitor or keyboard (Linux):
-#### Toolchain
-* [Etcher](https://etcher.io/)  (SD card writing tool)
-
-#### Setup
-
-1. Download Raspbian Image      
-[OS for Raspberry download](https://www.raspberrypi.org/downloads/)
-2. Write Image to SD Card use Etcher
-    1. Select your `.img`
-    2. Select your SD card
-    3. FLASH!
-3. Add “SSH” File to the SD Card Root
-Enable SSH by placing a file named “ssh” (without any extension) onto the boot partition of the SD card
-4. Boot Rasspberry Pi
-Pop your prepared SD card, power and a network cable into the Pi.
-5. Find your Pi’s IP Address
-6. SSH into your Pi
-I use PuTTY
-The default credentials are:
-```bash
-username: pi
-password: raspberry
-```
-7. Configure your Pi
-
-
 ## :sparkles: How to connect ZCU Eduroam:
+#### :diamond_shape_with_a_dot_inside:  Step 1. Edit `wpa_supplicant.conf`
 
-1. Download certificate
-`wget http://crl.zcu.cz/crl/DigiCert_Assured_ID_Root_CA.der -O /etc/wpa_supplicant/DigiCert_Assured_ID_Root_CA.der`
-2. We will use Wpa-supplicant. 
-3. Edit .conf file
-`sudo nano /etc/wpa_supplicant/wpa_supplicant.conf`
+`sudo nano /etc/wpa_supplicant/wpa_supplicant.conf`       
+And add to `wpa_supplicant.conf` this kode:
+
 ```bash
+country=CZ
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+update_config=1
+
 network={
-       ssid="eduroam"
-       key_mgmt=WPA-EAP
-       pairwise=CCMP
-       group=CCMP
-       eap=PEAP
-       ca_cert="/etc/wpa_supplicant/DigiCert_Assured_ID_Root_CA.der"
-       identity="orion-login@zcu.cz"
-       domain_suffix_match="zcu.cz"
-       phase2="auth=MSCHAPV2"
-       password="heslo pro eduroam"
+  ssid="eduroam"
+  key_mgmt=WPA-EAP
+  pairwise=CCMP
+  group=CCMP TKIP
+  eap=PEAP
+  ca_cert="/etc/wpa_supplicant/ca.pem"
+  identity="ORION-LOGIN@zcu.cz"
+  domain_suffix_match="zcu.cz"
+  phase2="auth=MSCHAPV2"
+  password="PASSWORD"
 }
 ```
 > Warning! `Ctrl+v` doesnt work here      
 > Save this file (in nano, press `ctrl+O`), then exit (`ctrl+x`).  
 
-   
-.....     
-[Link](http://support.zcu.cz/index.php/P%C5%99ipojen%C3%AD_mobiln%C3%ADch_za%C5%99%C3%ADzen%C3%AD/Jak_se_p%C5%99ipojit/Linux_Debian)
+<img src="http://i30.beon.ru/77/22/2282277/62/127305962/5.png" width="450" heigth="350">    
+
+#### :diamond_shape_with_a_dot_inside:  Step 2. Edit `interfaces` file
+` sudo nano /etc/network/interfaces`      
+And add to `interfaces` this kode:
+
+```bash
+# interfaces(5) file used by ifup(8) and ifdown(8)
+
+# Please note that this file is written to be used with dhcpcd
+# For static IP, consult /etc/dhcpcd.conf and 'man dhcpcd.conf'
+
+# Include files from /etc/network/interfaces.d:
+source-directory /etc/network/interfaces.d
+
+auto lo
+iface lo inet loopback
+
+iface eth0 inet manual
+
+allow-hotplug wlan0
+iface wlan0 inet manual
+    wpa-conf /etc/wpa_supplicant/wpa_supplicant.conf
+
+allow-hotplug wlan1
+iface wlan1 inet manual
+    wpa-conf /etc/wpa_supplicant/wpa_supplicant.conf
+```
+
+> Warning! `Ctrl+v` doesnt work here      
+> Save this file (in nano, press `ctrl+O`), then exit (`ctrl+x`).  
+
+<img src="http://i30.beon.ru/77/22/2282277/63/127305963/6.png" width="450" heigth="350">  
+
+#### :diamond_shape_with_a_dot_inside:  Step 3. Reboot your RPi
+
+`sudo reboot`
+
+#### :diamond_shape_with_a_dot_inside:  Step 4. Control connection
+1. Use `iwlist wlan0 scan | grep ESSID ` to show list all wi-fi
+2. Use `iwconfig wlan0` to show wi-fi you're connect 
 
 ## :sparkles: A module to control Raspberry Pi GPIO channels:
 These pins are a physical interface between the Pi and the outside world.
