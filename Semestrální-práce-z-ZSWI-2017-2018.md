@@ -20,7 +20,7 @@ programovací jazyk bude zvolen po vzájemné domluvě.
 4. [Výsledky projektu](#sparkles-výsledky-projektu)
 
 ## :sparkles: Dokumentace k projektu
-* www.draw.io - web pro tvořiní diagramu k projektu
+* www.draw.io - web pro tvořiní diagramu k projektu      
 [Link](https://github.com/pwnsauce8/ZSWI/tree/master/Dokumenty)
 
 ## :sparkles: Celý postup řešení
