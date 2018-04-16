@@ -254,14 +254,14 @@ pi@raspberrypi ~/Download/cmake-3.10.3 $ sudo make install
 ```
 pi@raspberrypi ~ $ mkdir boost
 pi@raspberrypi ~ $ cd boost
-pi@raspberrypi ~/boost $ wget http://sourceforge.net/projects/boost/files/boost/1.60.0/boost_1_60_0.tar.bz2
-pi@raspberrypi ~/boost $ tar xvfo boost_1_60_0.tar.bz2
+pi@raspberrypi ~/boost $ wget https://sourceforge.net/projects/boost/files/boost/1.65.1/boost_1_65_1.tar.gz
+pi@raspberrypi ~/boost $ tar -xvzf boost_1_65_1.tar.gz
 ```
 
 #### :diamond_shape_with_a_dot_inside: Install Full Boost Library
 
 ```
-pi@raspberrypi ~/boost $ cd boost_1_60_0
-pi@raspberrypi ~/boost/boost_1_60_0 $ ./bootstrap.sh
-pi@raspberrypi ~/boost/boost_1_60_0 $ sudo ./b2 install
+pi@raspberrypi ~/boost $ cd boost_1_65_1
+pi@raspberrypi ~/boost/boost_1_65_1 $ ./bootstrap.sh
+pi@raspberrypi ~/boost/boost_1_65_1 $ sudo ./b2 install
 ```
