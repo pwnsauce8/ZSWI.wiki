@@ -15,7 +15,7 @@ The Raspberry Pi is a series of small single-board computers.
     * [GPIO install for Raspbian Wheezy](#diamond_shape_with_a_dot_inside-for-raspbian-wheezy)
     * [GPIO install for other distributions](#diamond_shape_with_a_dot_inside--other-distributions)
     * [GRIO example control](#diamond_shape_with_a_dot_inside--gpio-control-example)
-7. CMake install (Version 3.10)
+7. [CMake install (Version 3.10)](#sparkles-cmake-install-version-310)
 8. Boost install (Version 1.65.1)
 9. Lab Streaming layers install
 
@@ -220,4 +220,29 @@ for x in range(0,7):
     time.sleep(.5)
     GPIO.output(13,False)
 GPIO.cleanup()
+```
+
+## :sparkles: CMake install (Version 3.10)
+
+#### :diamond_shape_with_a_dot_inside: Create a folder
+
+```
+pi@raspberrypi ~ $ mkdir Download
+pi@raspberrypi ~ $ cd Download
+```
+
+#### :diamond_shape_with_a_dot_inside: Download necessary file and extract it  
+
+```
+pi@raspberrypi ~/Download $ wget https://cmake.org/files/v3.10/cmake-3.10.3.tar.gz
+pi@raspberrypi ~/Download $ tar -xvzf cmake-3.10.3.tar.gz
+```
+
+#### :diamond_shape_with_a_dot_inside: Compile and install cmake
+
+```
+pi@raspberrypi ~/Download $ cd cmake-3.4.1/
+pi@raspberrypi ~/Download/cmake-3.10.3 $ sudo ./bootstrap
+pi@raspberrypi ~/Download/cmake-3.10.3 $ sudo make
+pi@raspberrypi ~/Download/cmake-3.10.3 $ sudo make install
 ```
