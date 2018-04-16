@@ -24,11 +24,15 @@ programovací jazyk bude zvolen po vzájemné domluvě.
 [Link](https://github.com/pwnsauce8/ZSWI/tree/master/Dokumenty)
 
 ## :sparkles: Celý postup řešení
-1. [Raspbian installation]()
+1. [Raspbian installation](https://github.com/pwnsauce8/ZSWI/wiki/Raspberry-Pi-(information)#sparkles-setup-raspberry-pi-whithout-a-monitor-or-keyboard-windows--interface)
 	* Step 1. SD cart formatting
 	* Step 2. Write Raspbian distributive to SD card
 	* Step 3. First boot Raspberry Pi 3 with PuTTY
-2. [Connect Eduroam wi-fi]()
+2. [Connect Eduroam wi-fi](https://github.com/pwnsauce8/ZSWI/wiki/Raspberry-Pi-(information)#sparkles-how-to-connect-zcu-eduroam)
+3. [CMake install](https://github.com/pwnsauce8/ZSWI/wiki/Raspberry-Pi-(information)#sparkles-cmake-install-version-310)
+4. [Boost install](https://github.com/pwnsauce8/ZSWI/wiki/Raspberry-Pi-(information)#sparkles-boost-install-version-1651)
+5. ..
+
 
 ## :sparkles: Testovací protokol
 ....
