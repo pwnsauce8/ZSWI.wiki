@@ -16,7 +16,7 @@ The Raspberry Pi is a series of small single-board computers.
     * [GPIO install for other distributions](#diamond_shape_with_a_dot_inside--other-distributions)
     * [GRIO example control](#diamond_shape_with_a_dot_inside--gpio-control-example)
 7. [CMake install (Version 3.10)](#sparkles-cmake-install-version-310)
-8. Boost install (Version 1.65.1)
+8. [Boost install (Version 1.65.1)](#sparkles-boost-install-version-1651)
 9. Lab Streaming layers install
 
 ## :sparkles: Best Operating Systems for Raspberry Pi 3:
@@ -245,4 +245,23 @@ pi@raspberrypi ~/Download $ cd cmake-3.4.1/
 pi@raspberrypi ~/Download/cmake-3.10.3 $ sudo ./bootstrap
 pi@raspberrypi ~/Download/cmake-3.10.3 $ sudo make
 pi@raspberrypi ~/Download/cmake-3.10.3 $ sudo make install
+```
+## :sparkles: Boost install (Version 1.65.1)
+
+
+#### :diamond_shape_with_a_dot_inside: Download and Extract file
+
+```
+pi@raspberrypi ~ $ mkdir boost
+pi@raspberrypi ~ $ cd boost
+pi@raspberrypi ~/boost $ wget http://sourceforge.net/projects/boost/files/boost/1.60.0/boost_1_60_0.tar.bz2
+pi@raspberrypi ~/boost $ tar xvfo boost_1_60_0.tar.bz2
+```
+
+#### :diamond_shape_with_a_dot_inside: Install Full Boost Library
+
+```
+pi@raspberrypi ~/boost $ cd boost_1_60_0
+pi@raspberrypi ~/boost/boost_1_60_0 $ ./bootstrap.sh
+pi@raspberrypi ~/boost/boost_1_60_0 $ sudo ./b2 install
 ```
