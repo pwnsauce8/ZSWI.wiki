@@ -20,7 +20,7 @@ The Raspberry Pi is a series of small single-board computers.
 9. Lab Streaming layers install
 
 ## :sparkles: Best Operating Systems for Raspberry Pi 3:
-**1. Raspbian OS – The Best OS for Raspberry Pi 3**    
+#### :diamond_shape_with_a_dot_inside: 1. Raspbian OS – The Best OS for Raspberry Pi 3    
 [Download](https://www.raspberrypi.org/downloads/)    
       
 <img src="http://infoweb.org.ua/wp-content/uploads/2016/06/Raspbian-1024x552.png" width="450" heigth="350">
@@ -29,14 +29,14 @@ The Raspberry Pi is a series of small single-board computers.
 > * It comes with pre-installed software like LibreOffice, email client, etc.
 > * You will easily find the guidelines and troubleshooting for Raspbian
 
-**2. Windows 10 IoT Core**
+#### :diamond_shape_with_a_dot_inside:  2. Windows 10 IoT Core
 
 <img src="https://i0.wp.com/www.iotleague.com/wp-content/uploads/2015/11/DefaultApp.png?fit=564%2C427" width="450" heigth="350">
         
 > * Projects like automated robots, home automation system, building smart gadgets, etc. can be successfully completed by the support of this Operating System
 > * Windows 10 IoT Core is best for prototype development of connected devices
 
-**3. Arch Linux ARM**
+#### :diamond_shape_with_a_dot_inside: 3. Arch Linux ARM
 
 <img src="http://wordpress.gambas.one/wp-content/uploads/2017/01/Arch-Linux-ARM.png" width="450" heigth="350">
         
@@ -44,7 +44,7 @@ The Raspberry Pi is a series of small single-board computers.
 > * It is a distribution of Linux for ARM computers
 > * Its simple base structure will provide you with the access of shaping the system according to your needs.
 
-**4. Snappy Ubuntu**
+#### :diamond_shape_with_a_dot_inside: 4. Snappy Ubuntu
 
 <img src="https://www.raspberrypistarterkits.com/wp-content/uploads/2017/02/snappy.jpeg" width="450" heigth="350">
         
