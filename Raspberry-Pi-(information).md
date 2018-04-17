@@ -101,7 +101,7 @@ password: raspberry
 > 1. `5 Interfacing option` -> `SSH`
 > 2. `5 Interfacing option` -> `VNC`
 
-#### Setup with interface
+#### :diamond_shape_with_a_dot_inside:  Setup with interface
 1. Use VNC Viewer
 2. File -> New Connection
 3. Add your Pi’s IP Address
