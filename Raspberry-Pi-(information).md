@@ -57,17 +57,17 @@ The Raspberry Pi is a series of small single-board computers.
 [Link](https://www.raspberrypistarterkits.com/products/operating-systems-raspberry-pi/)
 
 ## :sparkles: Setup Raspberry Pi whithout a monitor or keyboard (Windows) + Interface:
-#### Toolchain
+#### :diamond_shape_with_a_dot_inside: Toolchain
 
 * [SDFormatter](https://www.sdcard.org/downloads/formatter_4/)
 * [Win32 Disk Imager](https://sourceforge.net/projects/win32diskimager/)
 * [Advanced IP Scanner](http://www.advanced-ip-scanner.com/index2.php?utm_expid=62919999-64.-FO7UY40RKWq85Ty4Z8jaw.1)
 * [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
 
-for interface
+#### :diamond_shape_with_a_dot_inside: for interface
 * [VNC Viewer](https://www.realvnc.com/en/connect/download/viewer/)
 
-#### Setup
+#### :diamond_shape_with_a_dot_inside: Setup
 
 1. Download Raspbian Image      
 [OS for Raspberry download](https://www.raspberrypi.org/downloads/)
@@ -82,17 +82,24 @@ Pop your prepared SD card, power and a network cable into the Pi.
 6. SSH into your Pi    
 <img src="http://i30.beon.ru/77/22/2282277/96/127305896/2.png" width="450" heigth="350">    
  
-I use PuTTY    
+We use **PuTTY**    
 The default credentials are:    
+
 ```bash
 username: pi
 password: raspberry
 ```
+
 7. Configure your Pi
 
 `sudo raspi-config`     
 
 <img src="http://i30.beon.ru/77/22/2282277/45/127305945/4.png" width="450" heigth="350">       
+       
+      
+> To use VNC Viewer you will need to config your PI:
+> 1. `5 Interfacing option` -> `SSH`
+> 2. `5 Interfacing option` -> `VNC`
 
 #### Setup with interface
 1. Use VNC Viewer
