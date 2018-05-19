@@ -1,6 +1,6 @@
 * make sure python3 is installed (should be installed automatically on Raspbian OS)
 * cd to script folder
-* install pySerial and pyLSL module with pip3 and [check correct lsl library is used](./using pyLSL module on raspbian.md)
+* install pySerial and pyLSL module with pip3 and [check correct lsl library is used](using pyLSL module on raspbian.md)
 * find correct serial input device:
 ```bash
 $ dmesg | grep tty

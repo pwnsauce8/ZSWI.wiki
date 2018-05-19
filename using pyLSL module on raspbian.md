@@ -1,6 +1,6 @@
 To use pylsl module on Raspberry Pi with latest Raspbian installed we need to have pip installed.
-```bash
-\# apt-get install python3-pip
+```
+# apt-get install python3-pip
 ```
 
 When pip is installed we can download pylsl module by running
