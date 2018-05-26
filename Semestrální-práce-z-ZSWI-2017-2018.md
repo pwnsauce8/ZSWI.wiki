@@ -29,7 +29,8 @@ programovací jazyk bude zvolen po vzájemné domluvě.
 2. [Connect Eduroam wi-fi](https://github.com/pwnsauce8/ZSWI/wiki/Raspberry-Pi-(information)#sparkles-how-to-connect-zcu-eduroam)
 3. [CMake install](https://github.com/pwnsauce8/ZSWI/wiki/Raspberry-Pi-(information)#sparkles-cmake-install-version-310)
 4. [Boost install](https://github.com/pwnsauce8/ZSWI/wiki/Raspberry-Pi-(information)#sparkles-boost-install-version-1651)
-5. ..
+5. [Using pyLSL module on Raspbian](https://github.com/pwnsauce8/ZSWI/wiki/using-pyLSL-module-on-raspbian)
+6. [Using SerialSender.py script for our experiment](https://github.com/pwnsauce8/ZSWI/wiki/Using-SerialSender.py-script-for-our-experiment)
 
 ## :sparkles: Uživatelský manuál
 
@@ -84,4 +85,4 @@ Stimulace a klíd se třikrát střídají.
 
 #### :diamond_shape_with_a_dot_inside: Celý proces
 
-Získaná data z microproceseru půjdou do Raspberry Pi, který příkazem do terminalu `sudo python3 ....py` pustí script, který obalí EEG a EMG data protokolem LSL a označí je časovou značkou. Pak data budou odeslána po síti do počítače, na kterém bude puštěn Recorder. Získaná a obalovaná data uloží do souboru.
+Získaná data z microproceseru půjdou do Raspberry Pi, který příkazem do terminalu `sudo python3 SerialSender.py` (viz. [Using SerialSender.py script for our experiment](https://github.com/pwnsauce8/ZSWI/wiki/Using-SerialSender.py-script-for-our-experiment) ) pustí script, který obalí EEG a EMG data protokolem LSL a označí je časovou značkou. Pak data budou odeslána po síti do počítače, na kterém bude puštěn Recorder. Získaná a obalovaná data uloží do souboru.
