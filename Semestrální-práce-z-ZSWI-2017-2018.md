@@ -85,4 +85,4 @@ Stimulace a klíd se třikrát střídají.
 
 #### :diamond_shape_with_a_dot_inside: Celý proces
 
-Získaná data z microproceseru půjdou do Raspberry Pi, který příkazem do terminalu `sudo python3 SerialSender.py` (viz. [Using SerialSender.py script for our experiment](https://github.com/pwnsauce8/ZSWI/wiki/Using-SerialSender.py-script-for-our-experiment) ) pustí script, který obalí EEG a EMG data protokolem LSL a označí je časovou značkou. Pak data budou odeslána po síti do počítače, na kterém bude puštěn Recorder. Získaná a obalovaná data uloží do souboru.
+Získaná data z microproceseru půjdou do Raspberry Pi, který příkazem do terminalu `sudo python3 SerialSender.py` (viz. [Using SerialSender.py script for our experiment](https://github.com/pwnsauce8/ZSWI/wiki/Using-SerialSender.py-script-for-our-experiment) ) pustí script, který obalí EMG data protokolem LSL a označí je časovou značkou. Pak data budou odeslána po síti do počítače, na kterém bude spuštěn Recorder. Získaná a obalovaná data uloží do souboru.
