@@ -16,7 +16,6 @@ programovací jazyk bude zvolen po vzájemné domluvě.
 1. [Dokumentace](#sparkles-dokumentace-k-projektu)
 2. [Celý postup řešení](#sparkles-celý-postup-řešení)
 3. [Uživatelský manuál](#sparkles-uživatelský-manuál)
-4. [Výsledky projektu](#sparkles-výsledky-projektu)
 
 ## :sparkles: Dokumentace k projektu
 * www.draw.io - web pro tvořiní diagramu k projektu      
@@ -39,15 +38,16 @@ programovací jazyk bude zvolen po vzájemné domluvě.
 1. Olimex shield-ekg-emg      
 > EKG/EMG deska, která umožňuje deskám Arduino ovládat elektrokardiografické nebo elektromyografické signály.
 
-<img src="https://github.com/pwnsauce8/ZSWI/blob/master/Wiki_img/3.jpg" width="300" heigth="300">   
+<img src="https://github.com/pwnsauce8/ZSWI/blob/master/Wiki_img/3.jpg" width="300" heigth="300">       
 
 2. Open429Z-D     
 3. 32F429IDISCOVERY     
-<img src="https://github.com/pwnsauce8/ZSWI/blob/master/Wiki_img/7.jpg" width="300" heigth="300">
+<img src="https://github.com/pwnsauce8/ZSWI/blob/master/Wiki_img/7.jpg" width="300" heigth="300">     
 
 4. Raspberry Pi 3 Model B     
-<img src="https://github.com/pwnsauce8/ZSWI/blob/master/Wiki_img/10.jpg" width="300" heigth="300">
-5. PC s Windowsem  
+<img src="https://github.com/pwnsauce8/ZSWI/blob/master/Wiki_img/10.jpg" width="300" heigth="300">        
+
+5. PC s Windowsem      
 
 #### :diamond_shape_with_a_dot_inside: Připojení
 
@@ -58,7 +58,7 @@ programovací jazyk bude zvolen po vzájemné domluvě.
 2. Deska `Open429Z-D` a `32F429IDISCOVERY` jsou spojené mezi sebou.
 	* **Žlutý** vodič je __s1__ odpočínková fáze (10 sec).
 	* **Zelený** vodič je  __s2__ generuje se po přesáhnutí prahu EMG aktivity.
- 	* Pomocí **USB** se připojíme Raspberry Pi.
+ 	* Pomocí **USB** se připojíme Raspberry Pi.    
 
 <img src="https://github.com/pwnsauce8/ZSWI/blob/master/Wiki_img/11.png" width="500" heigth="500">
 	
@@ -69,7 +69,7 @@ programovací jazyk bude zvolen po vzájemné domluvě.
 * Piny na 3.3V:     
 	* **PC3** = **hnědý** vodič
 
-3.  Raspberry Pi
+3.  Raspberry Pi    
 	* **SD card** se všemi potřebnými programy.
 	* **Napájení**
 	* **Ethernet kabel** pro odesílaní obalených protokolem LSL dát na PC.
@@ -84,8 +84,4 @@ Stimulace a klíd se třikrát střídají.
 
 #### :diamond_shape_with_a_dot_inside: Celý proces
 
-1. 
-
-
-## :sparkles: Výsledky projektu
-....
+Získaná data z microproceseru půjdou do Raspberry Pi, který příkazem do terminalu `sudo python3 ....py` pustí script, který obalí EEG a EMG data protokolem LSL a označí je časovou značkou. Pak data budou odeslána po síti do počítače, na kterém bude puštěn Recorder. Získaná a obalovaná data uloží do souboru.
